@@ -1,0 +1,84 @@
+[Farmer dials *384#]
+          |
+          v
+[Check if number exists in DB]
+      /          \
+   New User     Returning User
+     |                 |
+     v                 v
+[Welcome / Language]  [Main Menu: Sell Produce | My Listings | Orders | Market Prices | Account]
+     |
+[Enter Full Name]
+     |
+[Select District]
+     |
+     v
+[Registration Complete] --> [Main Menu]
+
+---------------- Main Menu ----------------
+1. Sell Produce
+2. My Listings
+3. Check Orders
+4. Market Prices
+5. My Account
+------------------------------------------
+
+--- Sell Produce Flow ---
+[Select Category]
+    |
+    v
+[Select Item]
+    |
+    v
+[Enter Quantity]
+    |
+    v
+[Select Unit (Box/Kg/Pail)]
+    |
+    v
+[Enter Price per Unit]
+    |
+    v
+[Confirm Listing]
+  |          \
+Confirm      Cancel
+  |            |
+  v            v
+[Listing Live]  [Return to Main Menu]
+
+--- My Listings Flow ---
+[Show Active Listings]
+    |
+    v
+[Select Listing]
+    |          \
+Mark Sold    Remove Listing
+    |            |
+    v            v
+[Update Status] [Listing Removed]
+    |
+Return to Main Menu
+
+--- Orders Flow ---
+[Show Recent Orders]
+    |
+    v
+[Select Order]
+    |
+[Show Order Details: Buyer, Item, Quantity, Status, Call Buyer]
+    |
+Return to Main Menu
+
+--- Market Prices Flow ---
+[Select Produce]
+    |
+    v
+[Show Avg Price in Farmer's District]
+    |
+Return to Main Menu
+
+--- Account Flow ---
+[Change Language]
+[Change Location]
+[Back to Main Menu]
+
